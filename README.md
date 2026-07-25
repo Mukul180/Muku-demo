@@ -1,2 +1,2 @@
 # Muku-demo
-This one is used only for demo
+This one is used only for demo.
